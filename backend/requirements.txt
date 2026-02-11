@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+python-dotenv
+redis
+rq
+pymongo
+boto3
+requests
+langchain
+langchain-groq
+langchain-google-genai
+langchain-qdrant
+langchain-text-splitters
+python-multipart
